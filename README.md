@@ -20,6 +20,5 @@ at home and match outcomes in Serie A.
 
 ## Key Findings
 - Home win percentage: 41,8%
-- Away win percentage: 29,5%
-- Draw percentage: 28,7%
-
+- Away win percentage: 28,7%
+- Draw percentage: 29,5%
